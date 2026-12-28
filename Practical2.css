@@ -1,0 +1,84 @@
+body {
+    background-color: #dff6fa;
+    font-family: Arial, sans-serif;
+}
+
+.main-heading {
+    background-color: #293990;
+    color: white;
+    text-align: center;
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+.container {
+    background-color: #eafafa;
+    width: 450px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px gray;
+}
+
+h1 {
+    background-color: #3b4d9d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin: -20px -20px 25px -20px;
+    border-radius: 12px 12px 0px 0px;
+    font-size: 25px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+label {
+    width: 140px;
+    font-size: 16px;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background-color: #f5ffff;
+    font-size: 14px;
+}
+
+.gender {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+
+button {
+    background-color: #0f42b1;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.reset {
+    background-color: #cbd5dc;
+    color: #555;
+}
